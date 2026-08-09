@@ -1,4 +1,4 @@
-# Broker Deposit API Integration Framework
+# API Integration Framework
 
 A sanitized, production-style proof of concept for turning broker-submitted XML applications into validated customer, membership, funding-account, term-deposit, ownership, and posting API operations.
 
