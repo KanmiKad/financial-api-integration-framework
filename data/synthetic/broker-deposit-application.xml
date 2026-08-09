@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BrokerDepositBatch batchId="DEMO-2026-001" submittedAt="2026-08-08T13:00:00Z">
+  <Application applicationId="APP-DEMO-1001">
+    <Owners>
+      <Owner role="Primary" clientReference="CLIENT-DEMO-01">
+        <Name><Given>Avery</Given><Family>Morgan</Family></Name>
+        <DateOfBirth>1987-04-12</DateOfBirth>
+        <Email>avery.morgan@example.invalid</Email>
+        <Phone countryCode="1" areaCode="555">0101001</Phone>
+        <Address><Line1>100 Example Avenue</Line1><City>Sampleton</City><Province>ON</Province><PostalCode>A1A1A1</PostalCode><Country>CA</Country></Address>
+        <Identification type="Passport" issuingRegion="CA" expiresOn="2030-04-12">SYNTHETIC-0001</Identification>
+        <TaxResidency country="CA" taxIdLastFour="0001" />
+      </Owner>
+      <Owner role="Joint" clientReference="CLIENT-DEMO-02">
+        <Name><Given>Jordan</Given><Family>Morgan</Family></Name>
+        <DateOfBirth>1988-09-21</DateOfBirth>
+        <Email>jordan.morgan@example.invalid</Email>
+        <Phone countryCode="1" areaCode="555">0101002</Phone>
+        <Address><Line1>100 Example Avenue</Line1><City>Sampleton</City><Province>ON</Province><PostalCode>A1A1A1</PostalCode><Country>CA</Country></Address>
+        <Identification type="DriversLicence" issuingRegion="ON" expiresOn="2029-09-21">SYNTHETIC-0002</Identification>
+        <TaxResidency country="CA" taxIdLastFour="0002" />
+      </Owner>
+    </Owners>
+    <FundingAccount institutionCode="999" transit="00000" accountLastFour="9999" />
+    <TermDeposit product="DEMO-GIC" amount="25000.00" currency="CAD" termMonths="12" interestRate="3.50" interestFrequency="AtMaturity" />
+  </Application>
+</BrokerDepositBatch>

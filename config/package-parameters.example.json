@@ -1,0 +1,8 @@
+{
+  "environment": "Development",
+  "server": "localhost",
+  "database": "EnterpriseEtlDemo",
+  "processingDate": "2026-08-07",
+  "failOnValidationError": true
+}
+
